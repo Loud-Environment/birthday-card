@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* Makes width/height include padding and border */
+  margin: 0; /* Removes default margins */
+  padding: 0; /* Removes default padding */
+}
+
+body {
+  font-family: "Poiret One", sans-serif;
+  font-size: 1.25em;
+  color: white;
+  text-shadow: 0px 0px 5px black;
+  text-align: center;
+  background: linear-gradient(#b8afaa, #392b2a);
+}
+
+.portrait {
+  width: 40%;
+  max-width: 887px;
+  margin: 20px 0px 20px 0px;
+  border: 10px solid #c0b0a0;
+  border-radius: 50%;
+}
+
+.bday-age,
+.bday-date {
+  padding: 5px 10px;
+  background-color: #c0b0a0;
+  border-radius: 10px;
+}
+
+#header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin: 25px auto 20px auto;
+}
+
+h2,
+h3 {
+  margin: 20px 0px 20px 0px;
+}
+
+h4 {
+  margin-bottom: 35px;
+}
+
+.gift-section {
+  margin: 50px 0px;
+}
+
+.gift-img {
+  background-image: url(images/gift-box.png);
+  width: 400px;
+  height: 400px;
+  display: block;
+  margin: 20px auto 5px auto;
+  border: 5px solid whitesmoke;
+  border-radius: 10px;
+}
+
+#gift-img-happy:hover {
+  background-image: url(images/happy.gif);
+}
+
+#gift-img-office:hover {
+  background-image: url(images/excited.gif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top left;
+}
+
+#gift-img-money {
+  width: 400px;
+  height: 300px;
+  background-position: center;
+}
+
+#gift-img-money:hover {
+  background-image: url(images/money.gif);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#gift-img-cheers:hover {
+  background-image: url(images/cheers.gif);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
